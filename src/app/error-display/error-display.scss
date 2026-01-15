@@ -1,0 +1,50 @@
+.error-display-card {
+  margin: 16px;
+  text-align: center;
+
+  mat-card-header {
+    justify-content: center;
+
+    mat-card-subtitle {
+      color: #666;
+      font-size: 14px;
+    }
+  }
+
+  .hangman-container {
+    margin: 20px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 200px;
+
+    .hangman-image {
+      max-width: 100%;
+      max-height: 180px;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+      &:hover {
+        transform: scale(1.05);
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+      }
+    }
+  }
+
+  .progress-container {
+    margin-top: 16px;
+
+    mat-progress-bar {
+      height: 8px;
+      border-radius: 4px;
+    }
+
+    .remaining-guesses {
+      margin: 8px 0 0 0;
+      font-size: 14px;
+      color: #666;
+      font-weight: 500;
+    }
+  }
+}

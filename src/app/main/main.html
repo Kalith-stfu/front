@@ -1,0 +1,23 @@
+<div class="game-container">
+  <mat-card class="game-header">
+    <mat-card-header>
+      <mat-card-title>🎯 Виселица</mat-card-title>
+    </mat-card-header>
+    <mat-card-actions align="end">
+      <button mat-raised-button color="primary" (click)="startNewGame()">
+        Новая игра
+      </button>
+    </mat-card-actions>
+  </mat-card>
+
+  <div class="game-content">
+    <div class="left-column">
+      <app-error-display></app-error-display>
+    </div>
+
+    <div class="right-column">
+      <app-word-display></app-word-display>
+      <app-keyboard></app-keyboard>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,17 @@
+<mat-card class="word-display-card">
+  <mat-card-header>
+    <mat-card-title>Слово для угадывания</mat-card-title>
+  </mat-card-header>
+  <mat-card-content>
+    <div class="word-container">
+      <mat-chip-set>
+        <mat-chip
+          *ngFor="let letter of getWordLetters(); trackBy: trackByIndex"
+          [class.guessed]="letter !== '_'"
+          [class.empty]="letter === '_'">
+          {{ letter === '_' ? '' : letter }}
+        </mat-chip>
+      </mat-chip-set>
+    </div>
+  </mat-card-content>
+</mat-card>

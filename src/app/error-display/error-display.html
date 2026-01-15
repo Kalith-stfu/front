@@ -1,0 +1,26 @@
+<mat-card class="error-display-card">
+  <mat-card-header>
+    <mat-card-title>Виселица</mat-card-title>
+    <mat-card-subtitle>Ошибок: {{ gameState.wrongGuesses }}/{{ gameState.maxWrongGuesses }}</mat-card-subtitle>
+  </mat-card-header>
+  <mat-card-content>
+    <div class="hangman-container">
+      <img
+        class="hangman-image"
+        [src]="getHangmanImage()"
+        [alt]="'Виселица - ' + gameState.wrongGuesses + ' ошибок'"
+        loading="lazy">
+    </div>
+
+    <div class="progress-container">
+      <mat-progress-bar
+        mode="determinate"
+        [value]="getProgressPercentage()"
+        [color]="getProgressColor()">
+      </mat-progress-bar>
+      <p class="remaining-guesses">
+        Осталось попыток: {{ getRemainingGuesses() }}
+      </p>
+    </div>
+  </mat-card-content>
+</mat-card>
